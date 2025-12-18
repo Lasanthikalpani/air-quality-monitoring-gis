@@ -1,0 +1,50 @@
+project:
+  name: "Air Quality Monitoring Network Optimization"
+  location: "Colombo, Sri Lanka"
+  crs: "EPSG:5234"
+  
+data:
+  # Simulated station locations (Colombo area)
+  existing_stations:
+    - name: "Fort Station"
+      type: "Urban Background"
+      lon: 79.8444
+      lat: 6.9271
+      year: 2010
+    - name: "Borella Station"
+      type: "Traffic"
+      lon: 79.8775
+      lat: 6.9214
+      year: 2015
+    - name: "Dehiwala Station"
+      type: "Industrial"
+      lon: 79.8628
+      lat: 6.8567
+      year: 2018
+    - name: "Kolonnawa Station"
+      type: "Industrial"
+      lon: 79.8950
+      lat: 6.9333
+      year: 2020
+    - name: "Kotte Station"
+      type: "Suburban"
+      lon: 79.9089
+      lat: 6.8919
+      year: 2012
+      
+analysis:
+  station_buffer_radius: 2000  # meters
+  grid_cell_size: 100  # meters
+  num_new_stations: 5
+  num_candidate_sites: 100
+  
+weights:
+  pollution_exposure: 0.35
+  population_coverage: 0.30
+  distance_from_existing: 0.20
+  proximity_to_greenspace: 0.15
+  
+output:
+  save_results: true
+  formats: ["png", "html", "geojson", "csv", "json"]
+  dpi: 300

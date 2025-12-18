@@ -1,0 +1,11 @@
+station_id,name,type,status,year,longitude,latitude,suitability
+E1,Fort Station,Urban Background,Existing,2010,79.8444,6.9271,N/A
+E2,Borella Station,Traffic,Existing,2015,79.8775,6.9214,N/A
+E3,Dehiwala Station,Industrial,Existing,2018,79.8628,6.8567,N/A
+E4,Kolonnawa Station,Industrial,Existing,2020,79.895,6.9333,N/A
+E5,Kotte Station,Suburban,Existing,2012,79.9089,6.8919,N/A
+P1,Proposed P1,To be determined,Proposed,N/A,79.8511894736842,6.9171736842105265,0.887
+P2,Proposed P2,To be determined,Proposed,N/A,79.88513684210527,6.8567,0.789
+P3,Proposed P3,To be determined,Proposed,N/A,79.89192631578948,6.913142105263158,0.843
+P4,Proposed P4,To be determined,Proposed,N/A,79.87834736842105,6.884921052631579,0.830
+P5,Proposed P5,To be determined,Proposed,N/A,79.8444,6.880889473684211,0.566

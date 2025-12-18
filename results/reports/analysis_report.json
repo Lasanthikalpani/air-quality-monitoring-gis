@@ -1,0 +1,11 @@
+{
+  "analysis_date": "2025-12-18 14:16:37",
+  "existing_stations": 5,
+  "proposed_stations": 5,
+  "total_stations_after": 10,
+  "current_coverage_pct": 28.03339740557137,
+  "estimated_new_coverage_per_station": 12.6,
+  "avg_suitability": 0.7829066859840137,
+  "min_suitability": 0.5659676397372188,
+  "max_suitability": 0.8871746430507021
+}
