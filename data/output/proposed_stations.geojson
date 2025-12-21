@@ -3,10 +3,10 @@
 "name": "proposed_stations",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
-{ "type": "Feature", "properties": { "suitability": 0.88717464305070215, "station_id": "P1" }, "geometry": { "type": "Point", "coordinates": [ 79.851189473684201, 6.917173684210526 ] } },
-{ "type": "Feature", "properties": { "suitability": 0.7885270170938079, "station_id": "P2" }, "geometry": { "type": "Point", "coordinates": [ 79.885136842105268, 6.8567 ] } },
-{ "type": "Feature", "properties": { "suitability": 0.84283961484589343, "station_id": "P3" }, "geometry": { "type": "Point", "coordinates": [ 79.891926315789476, 6.913142105263158 ] } },
-{ "type": "Feature", "properties": { "suitability": 0.83002451519244569, "station_id": "P4" }, "geometry": { "type": "Point", "coordinates": [ 79.878347368421046, 6.884921052631579 ] } },
-{ "type": "Feature", "properties": { "suitability": 0.56596763973721875, "station_id": "P5" }, "geometry": { "type": "Point", "coordinates": [ 79.8444, 6.880889473684211 ] } }
+{ "type": "Feature", "properties": { "suitability": 0.88779777223668943, "station_id": "P1" }, "geometry": { "type": "Point", "coordinates": [ 79.86137368421052, 6.905078947368421 ] } },
+{ "type": "Feature", "properties": { "suitability": 0.68543167399953953, "station_id": "P2" }, "geometry": { "type": "Point", "coordinates": [ 79.898715789473684, 6.860731578947369 ] } },
+{ "type": "Feature", "properties": { "suitability": 0.88224447924144478, "station_id": "P3" }, "geometry": { "type": "Point", "coordinates": [ 79.905505263157892, 6.901047368421053 ] } },
+{ "type": "Feature", "properties": { "suitability": 0.8364908030599485, "station_id": "P4" }, "geometry": { "type": "Point", "coordinates": [ 79.871557894736839, 6.860731578947369 ] } },
+{ "type": "Feature", "properties": { "suitability": 0.84746867992490937, "station_id": "P5" }, "geometry": { "type": "Point", "coordinates": [ 79.881742105263157, 6.888952631578947 ] } }
 ]
 }
